@@ -20,11 +20,10 @@ This project analyzes retail sales data to identify trends, evaluate profitabili
 
 ## Project Structure
 
-- data/ — Raw and processed datasets
-- notebooks/ — Python notebooks for cleaning and analysis
-- sql/ — SQL queries used to answer business questions
-- powerbi/ — Dashboard files and screenshots
-- reports/ — Findings and business recommendations
+- `src/` — Python scripts for data inspection and sales analysis
+- `powerbi/` — Downloadable Power BI report
+- `images/` — Dashboard screenshots displayed in this README
+- `data/` — Local folder for the Superstore dataset
 
 ## Key Business Questions
 
